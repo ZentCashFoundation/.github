@@ -12,11 +12,11 @@ Zent is a useful cryptocurrency for fast, secure and anonymous payments that can
 ## Resources
 - Web: https://zentcashfoundation.github.io
 - Explorer: https://zentcashfoundation.github.io/zentcash-explorer
-- Wallet (CLI): https://github.com/ZentCashFoundation/Zent/releases/tag/v1.26.3
+- Wallet (CLI): https://github.com/ZentCashFoundation/Zent/releases
 - Wallet (Gui):
    - Zent Cash Wallet (Suggested): https://github.com/ZentCashFoundation/zentcash-wallet/releases/tag/v3.4.9               
    - Zent Cash Wallet Electronic: https://github.com/ZentCashFoundation/zentcash-wallet-electronic/releases/tag/v0.3.15
-   - Zent Cash Mobile for Android:  https://play.google.com/store/apps/details?id=cash.zent.mobileapp
+   - Zent Cash Mobile for Android: https://github.com/ZentCashFoundation/zentcash-mobile-wallet/releases
 - Paper Wallet: https://zentcashfoundation.github.io/zentcash-paper-wallet
 - GitHub: https://github.com/ZentCashFoundation
 - Discord: https://discord.gg/tfaUE2G
